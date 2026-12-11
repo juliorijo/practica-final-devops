@@ -1,0 +1,17 @@
+{
+  "name": "practica-final-devops",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicacion Hola mundo con integracion y despliegue continuo",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "4.22.3"
+  }
+}
